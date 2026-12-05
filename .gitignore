@@ -1,0 +1,4 @@
+akenv/
+__pycache__/
+*.db
+*.pyc
